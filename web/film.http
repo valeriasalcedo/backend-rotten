@@ -1,0 +1,12 @@
+### Buscar pelicula por titulo
+GET https://api-filmatic.onrender.com/film/searchFilm/byTitle/Ici
+
+### Buscar pelicula por genero
+GET https://api-filmatic.onrender.com/film/searchFilm/byGenre/Science Fiction
+
+### Buscar pelicula por ratings
+GET https://api-filmatic.onrender.com/film/searchFilm/byRating/3.5/6.4
+
+
+### Ver peli
+GET https://api.themoviedb.org/3/search/tv?api_key=f1ef49cd416d7f693bf8065608e66b38&query=Friends&page=1

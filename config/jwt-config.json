@@ -1,0 +1,6 @@
+{
+    "secret": "mi-clave-secreta-es-segura",
+    "options": {
+        "expiresIn": "1d"
+    }
+}

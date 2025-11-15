@@ -1,0 +1,94 @@
+### Registrar usuario
+POST https://backend-rottentomatoes-clon-1.onrender.com/user/register
+Content-Type: application/json
+
+{
+    "username": "CarlosF",
+    "password": "02092002",
+    "email": "carlosgustavoforta@gmail.com"
+}
+
+### Registrar usuario
+POST https://api-filmatic.onrender.com/user/register
+Content-Type: application/json
+
+{
+    "username": "CarlosF",
+    "password": "02092002",
+    "email": "carlosgustavoforta@gmail.com"
+}
+
+### Actualizar datos de un usuario
+PUT https://api-filmatic.onrender.com/user/updateUser
+Content-Type: application/json
+
+{
+    "username": "CarlosF",
+    "email": "carlosgustavoforta@gmail.com"
+}
+
+### Borrar cuenta
+DELETE https://api-filmatic.onrender.com/user/deleteAccount
+
+### Logear un usuario
+POST https://api-filmatic.onrender.com/user/login
+Content-Type: application/json
+
+{
+    "username": "CarlosF",
+    "password": "02092002"
+}
+
+### Cerrar sesion de un usuario
+POST https://api-filmatic.onrender.com/user/logout
+
+### Obtener informacion del usuario logeado
+GET https://api-filmatic.onrender.com/user/getUser
+
+### Setear pregunta de seguridad
+POST https://api-filmatic.onrender.com/user/setSecurityQuestion
+Content-Type: application/json
+
+{
+    "email": "carlosgustavoforta@gmail.com",
+    "question": "¿Cual es tu color favorito?",
+    "answer": "azul"
+}
+
+### Enviar email para recuperacion de password
+POST https://api-filmatic.onrender.com/user/sendEmailRecovery
+Content-Type: application/json
+
+{
+    "email": "carlosgustavoforta@gmail.com"
+}
+
+### Ver pregunta de seguridad
+GET https://api-filmatic.onrender.com/user/getSecurityQuesiton
+
+
+### Responder pregunta de seguridad.
+POST https://api-filmatic.onrender.com/user/answerSecurityQuestion
+Content-Type: application/json
+
+{
+    "answer": "Azul"
+}
+
+### Cambiar contrasena
+PATCH https://api-filmatic.onrender.com/user/changePassword
+Content-Type: application/json
+
+{
+    "password": "Foden2004"
+}
+
+### Ver watchlist del usuario
+GET https://api-filmatic.onrender.com/user/getWatchlist
+
+
+
+
+
+### Test protected route
+GET https://api-filmatic.onrender.com/test

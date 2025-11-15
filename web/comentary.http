@@ -1,0 +1,7 @@
+### Anadir comentario
+POST https://api-filmatic.onrender.com/comentary/
+
+
+
+### Ver comentarios 
+GET https://api-filmatic.onrender.com/comentary/getComentaries/218145
