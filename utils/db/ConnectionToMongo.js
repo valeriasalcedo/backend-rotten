@@ -9,15 +9,14 @@ const __dirname = path.dirname(__filename);
 
 // Lee el archivo JSON y parsea su contenido
 const mongoConfigPath = path.resolve(__dirname, '../../config/mongoConfig.json');
+
+
 const mongoConfig = JSON.parse(fs.readFileSync(mongoConfigPath, 'utf-8'));
 
 const createConnectionToMongo = async (uri) => {
     try {
         // console.log(uri);
-        return mongoose.createConnection(uri, {
-            useNewUrlParser: true,
-            useUnifiedTopology: true,
-        });
+        return mongoose.createConnection(uri);
     } catch (error) {
         console.log(error);
         throw error;
