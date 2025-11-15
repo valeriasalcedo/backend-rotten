@@ -55,7 +55,6 @@ export class FilmController {
         try {
             const { genre } = req.params;
             console.log(req.params)
-            console.log(genre) // Suponiendo que los géneros se envían en el cuerpo de la solicitud
             const films = await FilmModel.getFilmsByGenres({genres: genre});
             res.status(200).json({
                 success: true,

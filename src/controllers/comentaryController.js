@@ -8,7 +8,6 @@ export class ComentaryController {
             console.log(req.body)
             const { newReview, film, type } = req.body;
             console.log('el comentario es', newReview)
-            //console.log(req.user)
             console.log('el film donde se hizo el comentario es',film)
             const filmAlreadyExists = await FilmModel.verifyFilm({ title: film.titulo });
             console.log('film already exists es ', filmAlreadyExists);

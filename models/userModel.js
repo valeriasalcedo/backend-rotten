@@ -170,7 +170,7 @@ export class UserModel {
             const user = await User.findById(userId);
             console.log('user es', user);
             const filmId = film._id;
-            console.log('film id ess', filmId)
+            console.log('film id es', filmId)
             // Asegúrate de que filmId sea un ObjectId
             //const objectIdFilmId = mongoose.Types.ObjectId(filmId);
             const alreadyInWatchlist = user.watchlist.some(item => item.equals(filmId));

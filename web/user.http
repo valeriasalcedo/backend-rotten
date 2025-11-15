@@ -9,7 +9,7 @@ Content-Type: application/json
 }
 
 ### Registrar usuario
-POST https://api-filmatic.onrender.com/user/register
+POST https://backend-rotten-production.up.railway.app/user/register
 Content-Type: application/json
 
 {
@@ -19,7 +19,7 @@ Content-Type: application/json
 }
 
 ### Actualizar datos de un usuario
-PUT https://api-filmatic.onrender.com/user/updateUser
+PUT https://backend-rotten-production.up.railway.app/user/updateUser
 Content-Type: application/json
 
 {
@@ -28,10 +28,10 @@ Content-Type: application/json
 }
 
 ### Borrar cuenta
-DELETE https://api-filmatic.onrender.com/user/deleteAccount
+DELETE https://backend-rotten-production.up.railway.app/user/deleteAccount
 
 ### Logear un usuario
-POST https://api-filmatic.onrender.com/user/login
+POST https://backend-rotten-production.up.railway.app/user/login
 Content-Type: application/json
 
 {
@@ -40,13 +40,13 @@ Content-Type: application/json
 }
 
 ### Cerrar sesion de un usuario
-POST https://api-filmatic.onrender.com/user/logout
+POST https://backend-rotten-production.up.railway.app/user/logout
 
 ### Obtener informacion del usuario logeado
-GET https://api-filmatic.onrender.com/user/getUser
+GET https://backend-rotten-production.up.railway.app/user/getUser
 
 ### Setear pregunta de seguridad
-POST https://api-filmatic.onrender.com/user/setSecurityQuestion
+POST https://backend-rotten-production.up.railway.app/user/setSecurityQuestion
 Content-Type: application/json
 
 {
@@ -56,7 +56,7 @@ Content-Type: application/json
 }
 
 ### Enviar email para recuperacion de password
-POST https://api-filmatic.onrender.com/user/sendEmailRecovery
+POST https://backend-rotten-production.up.railway.app/user/sendEmailRecovery
 Content-Type: application/json
 
 {
@@ -64,11 +64,11 @@ Content-Type: application/json
 }
 
 ### Ver pregunta de seguridad
-GET https://api-filmatic.onrender.com/user/getSecurityQuesiton
+GET https://backend-rotten-production.up.railway.app/user/getSecurityQuesiton
 
 
 ### Responder pregunta de seguridad.
-POST https://api-filmatic.onrender.com/user/answerSecurityQuestion
+POST https://backend-rotten-production.up.railway.app/user/answerSecurityQuestion
 Content-Type: application/json
 
 {
@@ -76,7 +76,7 @@ Content-Type: application/json
 }
 
 ### Cambiar contrasena
-PATCH https://api-filmatic.onrender.com/user/changePassword
+PATCH https://backend-rotten-production.up.railway.app/user/changePassword
 Content-Type: application/json
 
 {
@@ -84,11 +84,11 @@ Content-Type: application/json
 }
 
 ### Ver watchlist del usuario
-GET https://api-filmatic.onrender.com/user/getWatchlist
+GET https://backend-rotten-production.up.railway.app/user/getWatchlist
 
 
 
 
 
 ### Test protected route
-GET https://api-filmatic.onrender.com/test
+GET https://backend-rotten-production.up.railway.app/test

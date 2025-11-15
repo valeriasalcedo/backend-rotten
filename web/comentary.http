@@ -1,7 +1,7 @@
 ### Anadir comentario
-POST https://api-filmatic.onrender.com/comentary/
+POST https://backend-rotten-production.up.railway.app/comentary/
 
 
 
 ### Ver comentarios 
-GET https://api-filmatic.onrender.com/comentary/getComentaries/218145
+GET https://backend-rotten-production.up.railway.app/comentary/getComentaries/218145

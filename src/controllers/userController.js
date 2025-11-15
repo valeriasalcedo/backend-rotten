@@ -185,7 +185,6 @@ export class UserController {
 
     static async patchPassword(req, res){
         try {
-            console.log('holi')
             // const alreadyInUseToken = req.cookies.validityToken;
             // console.log(req.cookies)
             // console.log('token', alreadyInUseToken);
